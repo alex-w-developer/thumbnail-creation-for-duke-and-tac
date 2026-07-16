@@ -1,0 +1,1 @@
+# thumbnail-creation-for-duke-and-tac
